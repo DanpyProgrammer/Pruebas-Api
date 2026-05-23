@@ -1,0 +1,6 @@
+@PruebaPili_HostAddress = http://localhost:5080
+
+GET {{PruebaPili_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
